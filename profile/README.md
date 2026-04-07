@@ -1,110 +1,108 @@
 # Why-Ex 🚀  
-**Reproducible Yocto development environments powered by Nix**
+![Build](https://img.shields.io/github/actions/workflow/status/why-ex/yx-env/nix.yml?branch=main)
+![Container](https://img.shields.io/badge/registry-ghcr.io-blue)
+![License](https://img.shields.io/github/license/why-ex/yx-env)
+
+### Reproducible Yocto Development, Finally.
 
 ---
 
-## 🧭 What is Why-Ex?
+> Build Yocto the same way. Every time. On every machine.
+
+---
+
+## 🧭 Overview
 
 Why-Ex provides deterministic, ready-to-use development environments for the Yocto Project using **Nix flakes**.
 
-The goal is simple:
+No more:
+- broken host setups  
+- inconsistent toolchains  
+- slow onboarding  
 
-> Make Yocto development reproducible, portable, and fast to onboard.
-
----
-
-## ⚡ Key Features
-
-- ❄️ Fully reproducible environments (Nix-based)
-- 🐳 Container images for CI and local use
-- 🔁 Support for multiple Yocto LTS branches
-- 🧪 GitHub Actions automation
-- 🧰 Dev shells for instant setup
+Just reproducible environments that work everywhere.
 
 ---
 
-## 📦 Core Projects
+## ⚡ What You Get
 
-### 🔧 `yx-env`
-Development environments and container images for Yocto workflows.
-
-- Dev shell (`nix develop`)
-- Container builds
-- Toolchain consistency across machines
-
-### 🌿 Yocto Profiles
-Profiles for different Yocto releases:
-
-- kirkstone (LTS)
-- scarthgap (LTS)
-- whinlatter (latest)
-
-Each profile defines:
-- toolchain versions
-- dependencies
-- environment setup
+- ❄️ Fully reproducible dev environments (Nix)
+- 🐳 Prebuilt container images (GHCR)
+- 🔁 Multi-version Yocto support
+- ⚙️ Automated CI builds
+- 🧰 Instant dev shells
 
 ---
 
 ## 🚀 Quick Start
 
-### 1. Enter development shell
+### Dev shell
 
-```bash
-nix develop .#yocto-kirkstone
-```
+    nix develop .#yocto-kirkstone
 
-### 2. Or run via container
+### Container
 
-```bash
-docker run -it ghcr.io/why-ex/yxenv:latest
-```
+    docker run -it ghcr.io/why-ex/yx-env:kirkstone
+
+---
+
+## 📦 Core Project
+
+### 🔧 yx-env
+
+The entry point into Why-Ex:
+
+- Development shells via Nix
+- Container images for CI and local use
+- Unified toolchains across Yocto versions
+
+👉 https://github.com/why-ex/yx-env
+
+---
+
+## 🌿 Supported Yocto Versions
+
+| Branch      | Type | Status |
+|------------|------|--------|
+| kirkstone  | LTS  | ✅ Stable |
+| scarthgap  | LTS  | ✅ Stable |
+| whinlatter | Dev  | 🚧 In progress |
 
 ---
 
 ## 🔄 CI / Automation
 
-We use GitHub Actions to:
+Every push:
 
-- build environments for all profiles
-- validate reproducibility
-- publish container images
+- builds all supported environments  
+- validates reproducibility  
+- publishes container images to GHCR  
 
-Each push ensures environments stay consistent across versions.
+Ensuring consistency across all machines and developers.
 
 ---
 
 ## 🎯 Philosophy
 
-Why-Ex is built around a few core principles:
+Why-Ex is built on:
 
-- **Reproducibility first** – no “works on my machine”
-- **Minimal friction** – fast onboarding for developers
-- **Version clarity** – explicit support for Yocto branches
-- **Automation-driven** – CI builds everything
-
----
-
-## 📊 Supported Matrix
-
-| Yocto Branch | Status | Environment |
-|-------------|--------|------------|
-| kirkstone   | ✅ LTS | Stable     |
-| scarthgap   | ✅ LTS | Stable     |
-| whinlatter  | 🚧     | Experimental |
+- **Reproducibility first**  
+- **Minimal friction**  
+- **Explicit versioning**  
+- **Automation over manual setup**  
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome!
+Contributions are welcome:
 
-- Improve environments
-- Add new Yocto profiles
-- Enhance CI workflows
+- Add new Yocto profiles  
+- Improve environments  
+- Extend CI workflows  
 
 ---
 
-## 📬 Contact
+## 📬 Get Involved
 
-Open an issue or start a discussion if you want to collaborate or use Why-Ex in your workflow.
+Open an issue or start a discussion to collaborate or integrate Why-Ex into your workflow.
